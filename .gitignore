@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.db
+pending.csv
+relay.lock
+*.log
