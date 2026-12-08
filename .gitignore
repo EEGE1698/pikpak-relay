@@ -4,3 +4,5 @@ __pycache__/
 pending.csv
 relay.lock
 *.log
+config.json
+session.json

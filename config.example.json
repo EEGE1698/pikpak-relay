@@ -1,0 +1,19 @@
+{
+  "share_link": "https://mypikpak.com/s/貼上分享連結",
+  "share_pass": "",
+  "pikpak_user": "you@example.com",
+  "pikpak_password": "",
+  "gdrive_remote": "gdrive:",
+  "gdrive_dest": "PikPak備份",
+  "gdrive_cap_gb": 400,
+  "pikpak_reserve_gb": 1.0,
+  "drive_safety_gb": 2.0,
+  "batch_max_files": 100,
+  "pause_sleep_min": 30,
+  "error_retry_s": 60,
+  "max_fail": 3,
+  "retry_failed_after_h": 24,
+  "restore_wait_s": 300,
+  "root_scan_pages": 20,
+  "rclone_flags": []
+}
